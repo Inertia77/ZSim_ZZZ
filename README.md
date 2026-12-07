@@ -1,3 +1,9 @@
+<!-- INERTIA-LIFECYCLE:START -->
+> **Project lifecycle / 项目生命周期：`DORMANT` · 休眠储备**  
+> 保留战斗模拟器及研究代码，不安排日常维护。重新用于当前绝区零版本前，先验证角色数据、战斗机制及计算准确性；有明确研究需求时可恢复开发。  
+> 状态确认日期：2026-12-08 (JST)。此标记为维护约定，不改变 GitHub 仓库设置。
+<!-- INERTIA-LIFECYCLE:END -->
+
 # ZZZ_Simulator
 
 English | [中文](./docs/README_CN.md)
